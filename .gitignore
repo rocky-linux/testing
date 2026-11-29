@@ -13,6 +13,7 @@ RPM-GPG-KEY*
 .vagrant
 vagrant-settings.yaml
 patch.yml
+rlutil.py
 */*/pdot
 */*/pdot-dev
 */*/isos
