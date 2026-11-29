@@ -188,5 +188,10 @@ if (( ${#all_pkgs[@]} == 0 )); then
   readarray all_pkgs < <(/usr/local/bin/yq '.debrand.r'"${rocky_rel}"' + .debrand.all | sort() | .[]' patch.yml)
 fi
 
-yq '.debrand | [.r9, .all] | .[] | .[]' patch.yml | sort | column -c100 -x
+if [[ "${iso_version}" == "9" ]]
+then
+  yq '.debrand | [.r9, .all] | .[] | .[]' patch.yml | sort | column -c100 -x
+else
+  yq '.debrand | [.r10, .all] | .[] | .[]' patch.yml | sort | column -c100 -x
+fi
 
