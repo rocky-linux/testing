@@ -17,11 +17,19 @@ end
 
 Vagrant.configure("2") do |config|
   config.vm.box = cfg["box_image"]
+  config.vm.box_version = cfg["box_version"]
+  config.disksize.size = cfg["box_disk_size"]
 
   config.vm.provider "virtualbox" do |vb|
     vb.memory = cfg["box_ram"]
     vb.cpus = cfg["box_cpus"]
   end
+
+  config.vm.provision "shell", name: "Grow root partition", inline: <<-SHELL
+    echo ", +" | sfdisk --no-reread --force -N 4 /dev/sda
+    partprobe
+    xfs_growfs /
+  SHELL
 
   config.vm.provision "shell", name: "Start Timestamp", inline: <<-SHELL
     echo "Starting QA:Testcase-Mediacheck on $(date)"

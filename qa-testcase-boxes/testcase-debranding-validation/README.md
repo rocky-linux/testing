@@ -14,6 +14,35 @@ The machine used for testing must...
 - have available disk space in the test directory to hold the ISO(s) to be tested.
 - have a connection to the Internet and/or access to pre-downloaded ISOs
 
+## Vagrant Box Addition (req'd as of 2026-12-31)
+
+>NOTE: On September 17, 2026 HashiCorp [announced](https://www.hashicorp.com/en/blog/hcp-vagrant-deprecation-important-dates-and-migration-guidance) it was deprecating HCP Vagrant through a phased process that will conclude December 31, 2026 with the full shutdown of all HCP Vagrant features including the hosting of the public registry of boxes. That means the `Vagrantfile`s provided in this repository must be modified to support direct pull from Rocky Linux repositories in order to use this tooling to perform testing and validation. To support our communities continued use of this tooling to assist with testing of Rocky Linux releases we will update this repository as required to allow continued use of the `vagrant` CLI tools.
+
+```bash
+[rocky@localhost ~]$ vagrant box add --provider virtualbox --name rockylinux/9 ./rockylinux-9.json  
+==> box: Loading metadata for box './rockylinux-9.json'
+    box: URL: file:///var/tmp/rocky-linux-testing/qa-testcase-boxes/testcase-mediacheck/rockylinux-9.json
+==> box: Adding box 'rockylinux/9' (v9.9.20261112) for provider: virtualbox (amd64)
+    box: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox-9.9-20261112.0.x86_64.vagrant.virtualbox.box
+    box: Calculating and comparing box checksum...
+==> box: Successfully added box 'rockylinux/9' (v9.9.20261112) for 'virtualbox (amd64)'!
+
+-or-
+
+[rocky@localhost ~]$ vagrant box add --provider libvirt --name rockylinux/9 ./rockylinux-9.json
+==> box: Loading metadata for box './rockylinux-9.json'
+    box: URL: file:///Volumes/Aura/Users/tcooper/boxes/rocky-linux/testing/rocky-linux-testing/qa-testcase-boxes/testcase-mediacheck/rockylinux-9.json
+==> box: Adding box 'rockylinux/9' (v9.9.20261112) for provider: libvirt (amd64)
+    box: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt-9.9-20261112.0.x86_64.vagrant.libvirt.box
+    box: Calculating and comparing box checksum...
+==> box: Successfully added box 'rockylinux/9' (v9.9.20261112) for 'libvirt (amd64)'!
+```
+
+```bash
+[rocky@localhost ~]$ vagrant box list
+rockylinux/9            (libvirt, 9.9.20261112, (amd64))
+rockylinux/9            (virtualbox, 9.9.20261112, (amd64))
+```
 
 ## Quick Start
 

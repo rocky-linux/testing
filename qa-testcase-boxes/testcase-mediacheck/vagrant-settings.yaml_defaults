@@ -2,9 +2,11 @@
 # copy this file to vagrant-settings.yaml to override Vagrant defaults
 
 box_image: "rockylinux/9"
+box_version: "9.9.20261112"
 box_ram: 2048
 box_cpus: 2
+box_disk_size: "30GB"
 
-version: "9.6"
+version: "9.9"
 arch: "x86_64"
-download_base: "http://dl.rockylinux.org/pub/rocky/9/isos"
+download_base: "http://dl.rockylinux.org"
