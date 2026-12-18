@@ -1,22 +1,22 @@
 # rpminspect examination
 
 
-## Resources:
+## Resources
 
 *   rpminspect : <https://github.com/rpminspect/rpminspect>
 *   rpminspect-data-fedora : <https://github.com/rpminspect/rpminspect-data-fedora>
 
 
-## Installation:
+## Installation
 
 The following packages were installed from EPEL with dependencies provided from EPEL, BaseOS, PowerTools and AppStream...
 
 ```
-$ dnf -y install rpminspect rpminspect-data-generic rpminspect-data-fedora
+dnf -y install rpminspect rpminspect-data-generic rpminspect-data-fedora
 ```
 
 
-## Customization:
+## Customization
 
 I customized the default Fedora vendor data to produce a partially updated VENDOR file that would not trigger failures that would otherwise be expected. That file is included as `rocky.yaml`.
 
@@ -162,13 +162,13 @@ Hint: [d]efault, [e]nabled, [x]disabled, [i]nstalled
 ### Download runc package from each container-tools module stream
 
 ```
-$ dnf download runc
-$ sudo dnf module enable container-tools:1.0
-$ dnf download runc
-$ sudo dnf module reset container-tools
-$ sudo dnf module enable container-tools:2.0
-$ dnf download runc
-$ sudo dnf module reset container-tools
+dnf download runc
+sudo dnf module enable container-tools:1.0
+dnf download runc
+sudo dnf module reset container-tools
+sudo dnf module enable container-tools:2.0
+dnf download runc
+sudo dnf module reset container-tools
 ```
 
 
