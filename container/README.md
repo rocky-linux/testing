@@ -1,5 +1,10 @@
 # container testing
 
+>NOTE: This is a legacy tool/process for testing early Rocky Linux containers
+>      that were produced prior to the use of Open Containers Initiative (OCI)
+>      tooling. The script in this directory can no longer be used with
+>      current Rocky Linux containers which are OCI containers.
+
 The script in this directory can be use to test Rocky Linux containers with
 systemd-nspawn on the target architecture (where supported).
 
