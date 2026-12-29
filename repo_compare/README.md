@@ -9,7 +9,7 @@ These scripts can be called against any repositories, but are designed to compar
 <br />
 <br />
 
-## QuickStart:
+## QuickStart
 
 How to get a friendly HTML menu comparison of RHEL vs. Rocky (like the one published on https://repocompare.rockylinux.org ):  
 
@@ -27,7 +27,7 @@ How to get a friendly HTML menu comparison of RHEL vs. Rocky (like the one publi
 <br />
 
 
-## Base repocompare script:
+## Base repocompare script
 
 The base script is **repo_compare_html.sh**, and takes a source repo and destination repo as arguments:  
   
@@ -44,7 +44,7 @@ WARNING:  The order of the arguments VERY MUCH MATTERS!  For Rocky 8 comparisons
 <br />
 <br />
 
-## Module Comparisons Script:
+## Module Comparisons Script
 
 This is a similar script to the above RepoCompare, but will analyze all the module versions against each other from one distro to the next.
 

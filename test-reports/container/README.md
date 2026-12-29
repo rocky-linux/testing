@@ -7,7 +7,9 @@ Some containers are run without a `systemd` setup inside of them and they also w
 ```bash
 docker exec -it a36fe2564052c9620e005973e766a793a83ef834621591e11e85a52a7cbf9064 /bin/sh
 ```
+
 Inside the container
+
 ```bash
 curl -Lo ./xsos bit.ly/xsos-direct
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current

@@ -74,7 +74,7 @@ Syncing Rocky Linux Repos... appstream baseos devel extras ha powertools resilie
 
 *NOTE: If you want/need to replace previous reports/analysis be sure to clean out JSON reports.*
 
-### Optional clean out previous reports...
+### Optional clean out previous reports
 
 ```
 [vagrant@rocky8u5 data]$ find rpminspect/rocky/8.5 -name "*.json" | wc -l
@@ -466,6 +466,7 @@ real	611m31.049s  <--- you do NOT want to do this often. Maybe only repeat on/if
 user	101m13.507s
 sys	88m19.529s
 ```
+
 *NOTE: As can be seen for abrt above, there are 17 PASSES_MATCH entries for each 100% successful comparison of non-modular packages.*
 
 *NOTE: Modular packages may have failure due only to package version being listed in the message for a test.*

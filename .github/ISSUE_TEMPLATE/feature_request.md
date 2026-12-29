@@ -7,6 +7,8 @@ assignees: ''
 
 ---
 
+<!-- markdownlint-disable MD036 -->
+
 *NOTE: This issue template is being created and may not be complete.*
 
 *NOTE: Please only submit feature requests to this repository for features
