@@ -1,6 +1,7 @@
 *NOTE: This pull request template is being created and may not be complete.*
 
 ---
+
 ## Author checklist (to be completed by original Author)
 
 - [ ] I have signed the Rocky Open Source Contributor Agreement (ROSCA).
@@ -13,6 +14,7 @@
   to Github.
 
 ---
+
 ## Rocky Testing checklist  (to be completed by Rocky team)
 
 - [ ] 1st Pass (Check that contribution is good fit for project and the Testing

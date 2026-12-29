@@ -2,7 +2,7 @@
 
 This document provides a reference example showing how OpenQA can be set up to test Rocky Linux in a containerized environment.
 
-## Docker setup:
+## Docker setup
 
 Run these steps for systems using Fedora:
  
@@ -10,7 +10,7 @@ Run these steps for systems using Fedora:
 1. Enable Docker service: `sudo systemctl enable --now docker`
 1. (Optional) Allow Docker use without sudo: `sudo usermod -aG docker $USER`
 
-## Podman setup:
+## Podman setup
 
 Run these steps for RHEL-based systems, such as Rocky Linux:
 

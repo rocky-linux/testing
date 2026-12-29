@@ -1,0 +1,47 @@
+{
+  "name": "rockylinux/10",
+  "description": "",
+  "short_description": "",
+  "versions": [
+    {
+      "version": "10.3.20261112",
+      "status": "active",
+      "description_html": "",
+      "description_markdown": "",
+      "providers": [
+        {
+          "name": "libvirt",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "491cf68af9e485bdd9317051ccfeb68301e86d04476a15b5cfd065d0bd7159ea",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/10/images/x86_64/Rocky-10-Vagrant-Libvirt-10.3-20261112.0.x86_64.vagrant.libvirt.box"
+        },
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "fada788c989a56d2e82668b1b09b4bbb9460f578b15f1e92b5b3052c5284a7ff",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/10/images/x86_64/Rocky-10-Vagrant-Vbox-10.3-20261112.0.x86_64.vagrant.virtualbox.box"
+        },
+        {
+          "name": "libvirt",
+          "architecture": "arm64",
+          "default_architecture": true,
+          "checksum": "388690be309ea265e37d410902b1890a8b9a0a297d50cd1aabf800e9684eda84",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-Vagrant-Libvirt-10.3-20261112.0.aarch64.vagrant.libvirt.box"
+        },
+        {
+          "name": "virtualbox",
+          "architecture": "arm64",
+          "default_architecture": true,
+          "checksum": "45e2d5041e7207e477dc104fb20d164568b40996a4f432b0a56b32ff8f315837",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-Vagrant-Vbox-10.3-20261112.0.aarch64.vagrant.virtualbox.box"
+        }
+      ]
+    }
+  ]
+}
