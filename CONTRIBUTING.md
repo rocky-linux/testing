@@ -2,7 +2,7 @@
 
 First of all, thanks for contributing to the Rocky Linux QA/Testing team!
 
-We're happy you've decided to help up make Rocky Linux better, and we hope you'd
+We're happy you've decided to help us make Rocky Linux better, and we hope you'd
 like to keep doing so in the future.
 
 However, with the intent of keeping everything manageable and reducing stress on
@@ -17,7 +17,7 @@ meets our quality control standards. If you fail to do this, we have
 [pre-commit.ci](https://pre-commit.ci) configured on all PRs, and it will flag
 up any errors that there may be.
 
-```shell
+```bash
 # After installing pre-commit...
 $ pre-commit install
 ```
