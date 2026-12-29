@@ -4,7 +4,7 @@ set -e
 #set -x
 
 BASEDIR="${HOME}/container"
-CONTAINER_URL_BASE=https://dl.rockylinux.org/pub/rocky
+CONTAINER_URL_BASE=https://dl.rockylinux.org/vault/rocky
 
 mkdir -p "${BASEDIR}" && cd "${BASEDIR}"
 
@@ -18,10 +18,11 @@ do
     for flavor in Base Minimal UBI;
     do
       CONTAINER="Rocky-${version_major}-Container-${flavor}.latest.${arch}.tar.xz"
+      echo ""
       echo "======================================================================"
       echo "  Testing Container: ${CONTAINER}"
       echo "======================================================================"
-      curl -R -C - -O \
+      curl -LOR \
          "${CONTAINER_URL_BASE}/${version}/images/${arch}/${CONTAINER}"
       if [[ -f "./${CONTAINER}" ]];
       then
