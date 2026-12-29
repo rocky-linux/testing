@@ -1,0 +1,47 @@
+{
+  "name": "rockylinux/9",
+  "description": "",
+  "short_description": "",
+  "versions": [
+    {
+      "version": "9.9.20261112",
+      "status": "active",
+      "description_html": "",
+      "description_markdown": "",
+      "providers": [
+        {
+          "name": "libvirt",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "f76ad1b8acbcd0663561452156d48ff5b26f1c399e27a513e441f3ad44100cf4",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt-9.9-20261112.0.x86_64.vagrant.libvirt.box"
+        },
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "5d8d892e7469d6f7bd5acea5071de5e5b88a829a1436f0e4b39ac86d055e69d5",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox-9.9-20261112.0.x86_64.vagrant.virtualbox.box"
+        },
+        {
+          "name": "libvirt",
+          "architecture": "arm64",
+          "default_architecture": true,
+          "checksum": "7f35dc60921c01d26b13f8240cbf9dff218d937170e08cc289d1e38600ba9446",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-Vagrant-Libvirt-9.9-20261112.0.aarch64.vagrant.libvirt.box"
+        },
+        {
+          "name": "virtualbox",
+          "architecture": "arm64",
+          "default_architecture": true,
+          "checksum": "84101b6951fbed237a2d468105557dc5aaae7fee4d48c56357ff73792c6a8bfe",
+          "checksum_type": "sha256",
+          "url": "https://dl.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-Vagrant-Vbox-9.9-20261112.0.aarch64.vagrant.virtualbox.box"
+        }
+      ]
+    }
+  ]
+}
